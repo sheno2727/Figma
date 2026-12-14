@@ -126,7 +126,7 @@ a {
 ```
 
 ## OUTPUT:
-![alt text](<Figma Sample.png>)
+![alt text](<Screenshot (50).png>)
 
 
 ## RESULT:
