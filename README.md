@@ -126,7 +126,7 @@ a {
 ```
 
 ## OUTPUT:
-c:\Users\acer\OneDrive\Pictures\Screenshots\Screenshot (50).png
+![alt text](<Figma Sample.png>)
 
 
 ## RESULT:
